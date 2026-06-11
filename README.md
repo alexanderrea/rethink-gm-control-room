@@ -1,5 +1,7 @@
 # GM Control Room
 
+**Live:** https://rethink-gm-control-room.vercel.app
+
 A clickable DCO/CMP command center for the GM × Rethink advertising pitch — a single integrated marketing calendar fed by Smartsheet, Figma, Clinch, Celtra and imported PDF briefs, with high-level and drilled-down views across roles.
 
 ## Features
